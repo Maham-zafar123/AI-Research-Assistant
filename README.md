@@ -1,9 +1,6 @@
 # 🔬 AI Research Paper Summarization Agent
 
-> UET Taxila — AI Assignment 1 — 2025  
-> Maham Zafar (22-SE-11) · Ahmad Saad (22-SE-14) · Ayesha Latif (22-SE-29)
 
----
 
 ## 🚀 Quick Setup
 
@@ -35,7 +32,6 @@ AI Research Assistant/
 ├── app.py              ← Streamlit UI
 ├── graph.py            ← LangGraph agent pipeline
 ├── .env                ← Your API keys (never share this!)
-├── .env.example        ← Template for .env
 ├── requirements.txt    ← Python dependencies
 └── README.md
 ```
